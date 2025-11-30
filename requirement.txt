@@ -1,0 +1,6 @@
+google-adk
+requests
+beautifulsoup4
+python-dotenv
+click
+google-cloud-aiplatform[adk,agent_engines]
